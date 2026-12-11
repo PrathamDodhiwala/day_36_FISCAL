@@ -1,0 +1,10 @@
+# Management findings
+- FY2027 base revenue ₹2,592L, EBIT ₹262.48L (10.13% margin), CFO ₹305.17L, closing cash ₹119.17L. Six months below ₹75L reserve; max monthly gap ₹36.66L, immediate opening gap ₹41L. Do not confuse accounting profitability with liquidity.
+- H1 simulated actual revenue is ₹28.43L below plan; costs exceed plan by ₹33.12L, EBIT ₹48.66L versus ₹110.21L, shortfall ₹61.55L. Lower activity should save ₹8.77L, but spending is ₹41.88L above flex. Material price variance ₹22.06L adverse; labour rate ₹6.02L adverse.
+- Manufacturing exceeds budget by ₹22.94L; technology utilisation 114.61%, sales/marketing 109.63%, HR 94.68%. HR underspend may reflect vacancies; verify service levels before reallocation. Manufacturing has largest absolute overspend, technology largest proportional overspend. Procurement/logistics marginally underspends.
+- Revenue growth scenario EBIT ₹372.21L yet month-end peak unfunded gap ₹9.28L as initial working capital rises. Reserve gap ₹84.28L. Plan funding and collections before growing.
+- Combined adverse EBIT −₹134.60L, closing cash −₹151.62L, reserve-inclusive gap ₹226.62L. Operating cost reduction raises EBIT to ₹313.36L; investigate avoidable costs, not blind cuts. Capex deferral improves closing cash by ₹50L but may impair capacity, maintenance or future returns.
+- Pilot allocation suggests discretionary emphasis on manufacturing (₹10L), sales (₹9L), procurement (₹8L); hypothetical net benefit ₹13.40L. This is conditional on funded mandatory costs and cash reserve. Verify supplier pricing and projected contributions before approval.
+- Use DISTRESS's liquidity signals and CASHFLOW's 13-week planning approach: accelerate receipts, scrutinise inventory and prioritise debt and essential capex. No additional borrowing assumed.
+
+- The rolling scenario starts from simulated September cash of ₹9.71L, projects March 2027 cash of ₹19.43L and a lowest future balance of −₹43.24L. This illustrates why a revised forecast can contradict an initially cash-positive budget.

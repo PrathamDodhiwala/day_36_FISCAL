@@ -1,0 +1,11 @@
+scenario,revenue_change,material_change,labour_change,opex_change,capex_change
+Base,0,0,0,0,0
+Revenue growth,0.1,0,0,0,0
+Revenue decline,-0.1,0,0,0,0
+Material inflation,0,0.1,0,0,0
+Labour inflation,0,0,0.1,0,0
+Marketing expansion,0,0,0,0.05,0
+Operating cost reduction,0,0,0,-0.1,0
+Capex deferral,0,0,0,0,-0.5
+Departmental reduction,0,0,0,-0.05,0
+Combined adverse,-0.2,0.15,0.1,0.1,0

@@ -1,0 +1,47 @@
+id,test,inputs,formula,expected,tolerance,actual_application,status
+F01,April revenue,Base April FY27,master_budget.csv revenue,190.08,1e-06,,Pending
+F02,April material,Base April FY27,master_budget.csv material,56.802240000000005,1e-06,,Pending
+F03,April labour,Base April FY27,master_budget.csv labour,30.983040000000003,1e-06,,Pending
+F04,April variable_oh,Base April FY27,master_budget.csv variable_oh,15.491520000000001,1e-06,,Pending
+F05,April fixed_oh,Base April FY27,master_budget.csv fixed_oh,27.166666666666668,1e-06,,Pending
+F06,April cogs,Base April FY27,master_budget.csv cogs,130.44346666666667,1e-06,,Pending
+F07,April gross_profit,Base April FY27,master_budget.csv gross_profit,59.63653333333335,1e-06,,Pending
+F08,April opex,Base April FY27,master_budget.csv opex,42.4,1e-06,,Pending
+F09,April depreciation,Base April FY27,master_budget.csv depreciation,6.336,1e-06,,Pending
+F10,April ebit,Base April FY27,master_budget.csv ebit,10.900533333333348,1e-06,,Pending
+F11,April tax,Base April FY27,master_budget.csv tax,1.475133333333337,1e-06,,Pending
+F12,April pat,Base April FY27,master_budget.csv pat,4.42540000000001,1e-06,,Pending
+F13,April material_purchases,Base April FY27,master_budget.csv material_purchases,48.20059616438351,1e-06,,Pending
+F14,April receipts,Base April FY27,master_budget.csv receipts,200.80876712328774,1e-06,,Pending
+F15,April supplier_payments,Base April FY27,master_budget.csv supplier_payments,134.26374063926937,1e-06,,Pending
+F16,April cfo,Base April FY27,master_budget.csv cfo,22.66989315068503,1e-06,,Pending
+F17,April closing_cash,Base April FY27,master_budget.csv closing_cash,38.33655981735169,1e-06,,Pending
+F18,April assets,Base April FY27,master_budget.csv assets,1731.003482191781,1e-06,,Pending
+F19,April liabilities,Base April FY27,master_budget.csv liabilities,882.5780821917808,1e-06,,Pending
+F20,April equity,Base April FY27,master_budget.csv equity,848.4254,1e-06,,Pending
+F21,April balance_difference,Base April FY27,master_budget.csv balance_difference,1.1368683772161603e-13,1e-06,,Pending
+F22,April reserve_gap,Base April FY27,master_budget.csv reserve_gap,36.66344018264831,1e-06,,Pending
+F23,April revenue_variance,Simulated April,expected_variances.csv revenue_variance,-9.439793872741546,1e-06,,Pending
+F24,April cost_variance,Simulated April,expected_variances.csv cost_variance,-2.2913700696517765,1e-06,,Pending
+F25,April profit_variance,Simulated April,expected_variances.csv profit_variance,-11.731163942393295,1e-06,,Pending
+F26,April price_variance,Simulated April,expected_variances.csv price_variance,-1.8246485467399793,1e-06,,Pending
+F27,April volume_variance,Simulated April,expected_variances.csv volume_variance,-7.615145326001567,1e-06,,Pending
+F28,April material_price_variance,Simulated April,expected_variances.csv material_price_variance,-3.2715948443047935,1e-06,,Pending
+F29,April labour_rate_variance,Simulated April,expected_variances.csv labour_rate_variance,-0.8922531393558515,1e-06,,Pending
+F30,April budget_utilisation,Simulated April,expected_variances.csv budget_utilisation,1.0127881286415172,1e-06,,Pending
+F31,April budget_overspend,Simulated April,expected_variances.csv budget_overspend,2.2913700696517765,1e-06,,Pending
+F32,April flex_cost,Simulated April,expected_flexible_budget.csv flex_cost,175.04190437287252,1e-06,,Pending
+F33,April activity_variance,Simulated April,expected_flexible_budget.csv activity_variance,4.137562293794161,1e-06,,Pending
+F34,April spending_variance,Simulated April,expected_flexible_budget.csv spending_variance,-6.428932363445938,1e-06,,Pending
+F35,Production,sales=100 opening=5 closing=10,100+10-5,105,1e-06,,Pending
+F36,Zero budget,actual=5 budget=0,utilisation undefined,N/M,1e-06,,Pending
+F37,Negative budget,budget=-1,reject negative expense budget,Reject,1e-06,,Pending
+F38,Missing data,revenue blank,reject,Reject,1e-06,,Pending
+F39,MAE,"actual=[10,20], forecast=[8,23]",(2+3)/2,2.5,1e-06,,Pending
+F40,RMSE,"errors=[2,-3]",sqrt(6.5),2.5495097567963922,1e-06,,Pending
+F41,WAPE,actual sum=30 abs errors=5,5/30,0.16666666666666666,1e-06,,Pending
+F42,Bias,"errors actual minus forecast=[2,-3]",mean,-0.5,1e-06,,Pending
+F43,Allocation sum,six departments,sum allocation,30.0,1e-06,,Pending
+F44,Allocation benefit,six departments,sum gross benefit,43.4,1e-06,,Pending
+F45,Infeasible allocation,available=5 minimum sum=10,reject,Infeasible,1e-06,,Pending
+F46,Scenario adverse,combined adverse,max reserve gap,226.62292602739706,1e-06,,Pending
